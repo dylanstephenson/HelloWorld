@@ -9,3 +9,5 @@ Hello World Example Project
 Python and VSCode
 
 # Useful Websites
+
+https://www.python.org/about/gettingstarted/
