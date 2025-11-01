@@ -2,7 +2,7 @@
 
 Hello World Example Project
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video] https://youtu.be/TThbi6LKVcI
 
 # Development Environment
 
